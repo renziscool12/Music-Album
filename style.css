@@ -1,0 +1,56 @@
+body {
+    background-color: blanchedalmond;
+    max-width: 900px;
+    margin: 0 auto;
+    /* Space outside the card */
+}
+
+.featured-card {
+    text-align: center;
+    font-family: cursive;
+    width: 60%;
+    max-width: 700px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    padding: 15px;
+    /* Space inside the card */
+    margin: 30px auto;
+}
+
+.featured-card p.rating {
+    text-align: center;
+}
+
+.featured-card p {
+    text-align: left;
+}
+
+
+.album-card p {
+    text-align: left;
+}
+
+.album-card p.rating {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    font-family: cursive;
+}
+
+.album-card {
+    text-align: center;
+    width: 60%;
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: aliceblue;
+    border-radius: 20px;
+    padding: 15px;
+    font-family: cursive;
+}
+
+footer {
+    text-align: center;
+    font-family: cursive;
+}
